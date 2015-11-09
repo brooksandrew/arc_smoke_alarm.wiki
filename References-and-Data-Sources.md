@@ -1,4 +1,5 @@
 #### Related work and references
+- The previous [DataKind DC Data Dive](http://www.meetup.com/DataKind-DC/events/220650281/) on Red Cross [Smoke Alarm project](https://hackpad.com/American-Red-Cross-DJuXtxOtqvw#:h=The-Effectiveness-of-Smoke-Ala).
 
 - [Smoke Alarms in U.S. Home Fires](http://www.nfpa.org/research/reports-and-statistics/fire-safety-equipment/smoke-alarms-in-us-home-fires): The most complete research report on Smoke Alarms, from NFPA.
 
