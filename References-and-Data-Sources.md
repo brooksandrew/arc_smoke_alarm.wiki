@@ -9,6 +9,8 @@
 		- [Their visualization website](http://labs.enigma.io/smoke-signals/)
 		- [github repo](https://github.com/enigma-io/smoke-signals-model), which including a [paper](https://github.com/enigma-io/smoke-signals-model/blob/master/paper/smoke-alarm-risk.pdf) with more details.
 
+- Red Cross [ESRI map](http://arc-nhq-gis.maps.arcgis.com/home/webmap/viewer.html?webmap=0e6044f83c5d4248bb020f364e8f8490)
+
 #### Public Data sources
 
 - [American Community Survey(ACS)](https://www.census.gov/programs-surveys/acs/) and [American Housing Survey(AHS)](http://www.census.gov/programs-surveys/ahs.html). Enigma linked them together in [this work](https://github.com/enigma-io/ahs-acs).
